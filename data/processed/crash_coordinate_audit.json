@@ -1,0 +1,54 @@
+{
+  "records": 70731,
+  "xy_inside": 70731,
+  "lonlat_inside": 70609,
+  "disagreements": 122,
+  "reverse_disagreements": 0,
+  "disagreements_by_year": {
+    "2022": 33,
+    "2023": 40,
+    "2024": 49
+  },
+  "disagreement_separation_m": {
+    "min": 0.15830160324990425,
+    "median": 0.5206343797650336,
+    "max": 0.7756503478016641
+  },
+  "disagreement_xy_boundary_distance_m": {
+    "min": 0.0009170429715233307,
+    "median": 0.09515238576971281,
+    "max": 0.29353293090357824
+  },
+  "disagreement_lonlat_boundary_distance_m": {
+    "min": 0.005191194271171886,
+    "median": 0.33193939500881,
+    "max": 0.6214156703380773
+  },
+  "disagreement_delta_longitude_degrees": {
+    "min": -7.6030000002447196e-06,
+    "median": -1.4210000074399431e-06,
+    "max": 7.496999998579668e-06
+  },
+  "disagreement_delta_latitude_degrees": {
+    "min": -6.179000095585252e-06,
+    "median": -3.6590000007663548e-06,
+    "max": -4.1999999922381903e-07
+  },
+  "all_records_separation_m": {
+    "min": 0.001857671449360918,
+    "median": 0.4123719266888513,
+    "max": 1.0264982824886122
+  },
+  "precision_model_matching_pairs": 70717,
+  "precision_model_matching_disagreements": 122,
+  "max_abs_geom_xy_degrees": 5.001012937100313e-10,
+  "max_abs_geog_xy_degrees": 1.000088900582341e-09,
+  "official_geometry_sample_matches": {
+    "2022": 2000,
+    "2023": 2000,
+    "2024": 2000
+  },
+  "minimum_xy_boundary_distance_m": 0.0009170429715233307,
+  "boundary_sha256": "33fbd61d4732fbd5990dd778973fe0c0c6bccc2d7b9e400e173c2a7e21f8146f",
+  "distance_crs": "EPSG:32617; separation uses WGS84 geodesic"
+}

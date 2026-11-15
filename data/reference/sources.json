@@ -1,0 +1,38 @@
+{
+  "retrieved_date": "2026-11-15",
+  "boundary_item": "https://www.arcgis.com/home/item.html?id=86b221bb68ca4364afe81d156e54f95c",
+  "files": {
+    "detroit_boundary.geojson": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/City_of_Detroit_Boundary/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "sha256": "33fbd61d4732fbd5990dd778973fe0c0c6bccc2d7b9e400e173c2a7e21f8146f"
+    },
+    "detroit_boundary_layer.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/City_of_Detroit_Boundary/FeatureServer/0?f=pjson",
+      "sha256": "3f20783dd8630a3a40d2fdb7fa1c05a0de83a5ff6b57a95aa60eb4d673ad3ebc"
+    },
+    "crashes_2022_layer.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/11?f=pjson",
+      "sha256": "ce89508adf7e28fdac3a11099d9bbfb175c31ee5812c286f4a8637fde467bd8c"
+    },
+    "crashes_2022_geometry_check.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/11/query?where=1%3D1&outFields=crash_id,longitude,latitude,geom,geog&outSR=4326&resultRecordCount=2000&f=json",
+      "sha256": "5247a89a0c3bb58c2418714dc0596157cf2ad5cf2e81879627eb331573aa7bee"
+    },
+    "crashes_2023_layer.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/12?f=pjson",
+      "sha256": "e0ea5d36083951a3b0c792ca128a34697354a3726f45730786aabfaccbc2103b"
+    },
+    "crashes_2023_geometry_check.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/12/query?where=1%3D1&outFields=crash_id,longitude,latitude,geom,geog&outSR=4326&resultRecordCount=2000&f=json",
+      "sha256": "3f50f2f94b0dd49711c3f6704abf43d6a2e432fab829a1850635720f850222aa"
+    },
+    "crashes_2024_layer.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/13?f=pjson",
+      "sha256": "2bf9e7aa3e96fcd11c0a1ecfbe1c46f503972bfe3412e3dbde04c43a286501d1"
+    },
+    "crashes_2024_geometry_check.json": {
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Traffic_Crashes/FeatureServer/13/query?where=1%3D1&outFields=crash_id,longitude,latitude,geom,geog&outSR=4326&resultRecordCount=2000&f=json",
+      "sha256": "f09a9c85db548906effcda23d0bd753664289e7bd2fddff1c63b5f6edd0d0243"
+    }
+  }
+}
