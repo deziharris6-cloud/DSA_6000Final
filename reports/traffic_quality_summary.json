@@ -1,0 +1,1204 @@
+{
+  "input_rows": 4324,
+  "output_rows": 4324,
+  "confirmed_exact_duplicates_removed": 0,
+  "geographic_filter_applied": false,
+  "missing_values_imputed": false,
+  "files": [
+    {
+      "file": "traffic_2022_part1.json",
+      "year": 2022,
+      "part": 1,
+      "rows": 1000,
+      "sha256": "2746244d7c78ea794011863f6b9c3737a8a84f5cf2d092da5f961d74674da852",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeInteger",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeInteger",
+        "num_caadt": "esriFieldTypeSmallInteger",
+        "num_single_unit_caadt": "esriFieldTypeSmallInteger",
+        "num_combined_unit_caadt": "esriFieldTypeSmallInteger",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeSmallInteger",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeSmallInteger",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 1000
+        },
+        "route_id": {
+          "int": 1000
+        },
+        "beginning_milepoint": {
+          "int": 546,
+          "float": 454
+        },
+        "ending_milepoint": {
+          "float": 1000
+        },
+        "location_id": {
+          "str": 1000
+        },
+        "facility_type": {
+          "str": 1000
+        },
+        "program": {
+          "str": 1000
+        },
+        "num_aadt": {
+          "int": 1000
+        },
+        "num_caadt": {
+          "int": 998,
+          "NoneType": 2
+        },
+        "num_single_unit_caadt": {
+          "int": 998,
+          "NoneType": 2
+        },
+        "num_combined_unit_caadt": {
+          "int": 998,
+          "NoneType": 2
+        },
+        "street_name": {
+          "str": 992,
+          "NoneType": 8
+        },
+        "from_description": {
+          "str": 1000
+        },
+        "to_description": {
+          "str": 1000
+        },
+        "num_lanes": {
+          "int": 991,
+          "NoneType": 9
+        },
+        "nfc_name": {
+          "str": 994,
+          "NoneType": 6
+        },
+        "posted_speed": {
+          "int": 973,
+          "NoneType": 27
+        },
+        "ObjectId": {
+          "int": 1000
+        },
+        "Shape__Length": {
+          "float": 1000
+        }
+      },
+      "object_id_min": 1,
+      "object_id_max": 1000,
+      "exceeded_transfer_limit": true,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": "{\"value\": \"\\\"\\\"\"}",
+        "route_id": "{\"value\": \"\\\"\\\"\"}",
+        "beginning_milepoint": "{\"value\": \"\\\"\\\"\"}",
+        "ending_milepoint": "{\"value\": \"\\\"\\\"\"}",
+        "location_id": null,
+        "facility_type": "{\"value\": \"\\\"\\\"\"}",
+        "program": "{\"value\": \"\\\"\\\"\"}",
+        "num_aadt": "{\"value\": \"average annual daily traffic\"}",
+        "num_caadt": "{\"value\": \"commercial average annual daily traffic\"}",
+        "num_single_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "num_combined_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "street_name": "{\"value\": \"\\\"\\\"\"}",
+        "from_description": "{\"value\": \"\\\"\\\"\"}",
+        "to_description": "{\"value\": \"\\\"\\\"\"}",
+        "num_lanes": "{\"value\": \"\\\"\\\"\"}",
+        "nfc_name": "{\"value\": \"\\\"\\\"\"}",
+        "posted_speed": "{\"value\": \"\\\"\\\"\"}",
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    },
+    {
+      "file": "traffic_2022_part2.json",
+      "year": 2022,
+      "part": 2,
+      "rows": 458,
+      "sha256": "818c173dc289267a3762e85932c9ca7d38476d757751d404e47f1e899980a808",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeInteger",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeInteger",
+        "num_caadt": "esriFieldTypeSmallInteger",
+        "num_single_unit_caadt": "esriFieldTypeSmallInteger",
+        "num_combined_unit_caadt": "esriFieldTypeSmallInteger",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeSmallInteger",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeSmallInteger",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 458
+        },
+        "route_id": {
+          "int": 458
+        },
+        "beginning_milepoint": {
+          "int": 234,
+          "float": 224
+        },
+        "ending_milepoint": {
+          "float": 458
+        },
+        "location_id": {
+          "str": 458
+        },
+        "facility_type": {
+          "str": 458
+        },
+        "program": {
+          "str": 458
+        },
+        "num_aadt": {
+          "int": 458
+        },
+        "num_caadt": {
+          "int": 458
+        },
+        "num_single_unit_caadt": {
+          "int": 458
+        },
+        "num_combined_unit_caadt": {
+          "int": 458
+        },
+        "street_name": {
+          "str": 453,
+          "NoneType": 5
+        },
+        "from_description": {
+          "str": 458
+        },
+        "to_description": {
+          "str": 458
+        },
+        "num_lanes": {
+          "int": 452,
+          "NoneType": 6
+        },
+        "nfc_name": {
+          "str": 454,
+          "NoneType": 4
+        },
+        "posted_speed": {
+          "int": 448,
+          "NoneType": 10
+        },
+        "ObjectId": {
+          "int": 458
+        },
+        "Shape__Length": {
+          "float": 458
+        }
+      },
+      "object_id_min": 1001,
+      "object_id_max": 1458,
+      "exceeded_transfer_limit": null,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": "{\"value\": \"\\\"\\\"\"}",
+        "route_id": "{\"value\": \"\\\"\\\"\"}",
+        "beginning_milepoint": "{\"value\": \"\\\"\\\"\"}",
+        "ending_milepoint": "{\"value\": \"\\\"\\\"\"}",
+        "location_id": null,
+        "facility_type": "{\"value\": \"\\\"\\\"\"}",
+        "program": "{\"value\": \"\\\"\\\"\"}",
+        "num_aadt": "{\"value\": \"average annual daily traffic\"}",
+        "num_caadt": "{\"value\": \"commercial average annual daily traffic\"}",
+        "num_single_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "num_combined_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "street_name": "{\"value\": \"\\\"\\\"\"}",
+        "from_description": "{\"value\": \"\\\"\\\"\"}",
+        "to_description": "{\"value\": \"\\\"\\\"\"}",
+        "num_lanes": "{\"value\": \"\\\"\\\"\"}",
+        "nfc_name": "{\"value\": \"\\\"\\\"\"}",
+        "posted_speed": "{\"value\": \"\\\"\\\"\"}",
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    },
+    {
+      "file": "traffic_2023_part1.json",
+      "year": 2023,
+      "part": 1,
+      "rows": 1000,
+      "sha256": "8d754b4395bd51e464bf69e33534da539babae928d86f48a7a200b29652a3dc1",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeInteger",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeInteger",
+        "num_caadt": "esriFieldTypeSmallInteger",
+        "num_single_unit_caadt": "esriFieldTypeSmallInteger",
+        "num_combined_unit_caadt": "esriFieldTypeSmallInteger",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeSmallInteger",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeSmallInteger",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 1000
+        },
+        "route_id": {
+          "int": 1000
+        },
+        "beginning_milepoint": {
+          "int": 838,
+          "float": 162
+        },
+        "ending_milepoint": {
+          "float": 1000
+        },
+        "location_id": {
+          "str": 1000
+        },
+        "facility_type": {
+          "str": 998,
+          "NoneType": 2
+        },
+        "program": {
+          "str": 1000
+        },
+        "num_aadt": {
+          "int": 1000
+        },
+        "num_caadt": {
+          "int": 745,
+          "NoneType": 255
+        },
+        "num_single_unit_caadt": {
+          "int": 745,
+          "NoneType": 255
+        },
+        "num_combined_unit_caadt": {
+          "int": 745,
+          "NoneType": 255
+        },
+        "street_name": {
+          "str": 987,
+          "NoneType": 13
+        },
+        "from_description": {
+          "str": 1000
+        },
+        "to_description": {
+          "str": 1000
+        },
+        "num_lanes": {
+          "int": 985,
+          "NoneType": 15
+        },
+        "nfc_name": {
+          "str": 990,
+          "NoneType": 10
+        },
+        "posted_speed": {
+          "int": 967,
+          "NoneType": 33
+        },
+        "ObjectId": {
+          "int": 1000
+        },
+        "Shape__Length": {
+          "float": 1000
+        }
+      },
+      "object_id_min": 1,
+      "object_id_max": 1000,
+      "exceeded_transfer_limit": true,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": "{\"value\": \"Unique Identifier for route location.\"}",
+        "route_id": "{\"value\": \"Unique Identifier for route location.\"}",
+        "beginning_milepoint": "{\"value\": \"Beginning mile point of the segment.\"}",
+        "ending_milepoint": "{\"value\": \"Ending mile point of the segment.\"}",
+        "location_id": "{\"value\": \"Location ID is an id assigned to the segment by MDOT.\"}",
+        "facility_type": "{\"value\": \"The type of road in the segment. Possible values include one-way roadway, two-way roadway, and ramp. Also referred to as Facility Type by MDOT.\"}",
+        "program": "{\"value\": \"Traffic program the given segment. Possible values can be trunkline, non-trunkline, and ramp. In Michigan, state trunklines are roads under the jurisdiction of the Michigan Department of Transportation (MDOT), while non-trunkline roads are under the jurisdiction of local agencies. State trunklines include all state highways, including those designated as Interstate, United States Numbered, or State Trunkline highways. These classifications are indicated by highway numbers with an I-, US, or M- prefix, respectively. Non-trunkline roads include all federal aid-eligible roads that are under the jurisdiction of local agencies such as county road commissions, townships, cities, and villages.\"}",
+        "num_aadt": "{\"value\": \"Annual Average Daily Traffic for the segment. This is the average amount of daily traffic for 2023.\"}",
+        "num_caadt": "{\"value\": \"Annual Average Daily Commercial Traffic for the segment. This is the average amount of daily commercial traffic for 2019. This value is a subset of AADT.\"}",
+        "num_single_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "num_combined_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "street_name": "{\"value\": \"Street name of where the segment is located.\"}",
+        "from_description": "{\"value\": \"The intersecting road at the beginning of the segment.\"}",
+        "to_description": "{\"value\": \"The intersecting road at the end of the segment.\"}",
+        "num_lanes": "{\"value\": \"Total number of lanes in both directions within the segment.\"}",
+        "nfc_name": "{\"value\": \"National Functional Classification (NFC) of the segment assigned by MDOT. These values include other principal arterial, other freeway, minor collector, interstate, minor arterial, and major collector.\"}",
+        "posted_speed": "{\"value\": \"Posted speed limit for segment.\"}",
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    },
+    {
+      "file": "traffic_2023_part2.json",
+      "year": 2023,
+      "part": 2,
+      "rows": 439,
+      "sha256": "ca8736fbdc1013d4b2230815d0a9636d6c099b51979c21cd52645e06e0cf2605",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeInteger",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeInteger",
+        "num_caadt": "esriFieldTypeSmallInteger",
+        "num_single_unit_caadt": "esriFieldTypeSmallInteger",
+        "num_combined_unit_caadt": "esriFieldTypeSmallInteger",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeSmallInteger",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeSmallInteger",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 439
+        },
+        "route_id": {
+          "int": 439
+        },
+        "beginning_milepoint": {
+          "int": 390,
+          "float": 49
+        },
+        "ending_milepoint": {
+          "float": 439
+        },
+        "location_id": {
+          "str": 439
+        },
+        "facility_type": {
+          "str": 439
+        },
+        "program": {
+          "str": 439
+        },
+        "num_aadt": {
+          "int": 439
+        },
+        "num_caadt": {
+          "NoneType": 137,
+          "int": 302
+        },
+        "num_single_unit_caadt": {
+          "NoneType": 137,
+          "int": 302
+        },
+        "num_combined_unit_caadt": {
+          "NoneType": 137,
+          "int": 302
+        },
+        "street_name": {
+          "str": 439
+        },
+        "from_description": {
+          "str": 439
+        },
+        "to_description": {
+          "str": 439
+        },
+        "num_lanes": {
+          "int": 439
+        },
+        "nfc_name": {
+          "str": 439
+        },
+        "posted_speed": {
+          "int": 436,
+          "NoneType": 3
+        },
+        "ObjectId": {
+          "int": 439
+        },
+        "Shape__Length": {
+          "float": 439
+        }
+      },
+      "object_id_min": 1001,
+      "object_id_max": 1439,
+      "exceeded_transfer_limit": null,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": "{\"value\": \"Unique Identifier for route location.\"}",
+        "route_id": "{\"value\": \"Unique Identifier for route location.\"}",
+        "beginning_milepoint": "{\"value\": \"Beginning mile point of the segment.\"}",
+        "ending_milepoint": "{\"value\": \"Ending mile point of the segment.\"}",
+        "location_id": "{\"value\": \"Location ID is an id assigned to the segment by MDOT.\"}",
+        "facility_type": "{\"value\": \"The type of road in the segment. Possible values include one-way roadway, two-way roadway, and ramp. Also referred to as Facility Type by MDOT.\"}",
+        "program": "{\"value\": \"Traffic program the given segment. Possible values can be trunkline, non-trunkline, and ramp. In Michigan, state trunklines are roads under the jurisdiction of the Michigan Department of Transportation (MDOT), while non-trunkline roads are under the jurisdiction of local agencies. State trunklines include all state highways, including those designated as Interstate, United States Numbered, or State Trunkline highways. These classifications are indicated by highway numbers with an I-, US, or M- prefix, respectively. Non-trunkline roads include all federal aid-eligible roads that are under the jurisdiction of local agencies such as county road commissions, townships, cities, and villages.\"}",
+        "num_aadt": "{\"value\": \"Annual Average Daily Traffic for the segment. This is the average amount of daily traffic for 2023.\"}",
+        "num_caadt": "{\"value\": \"Annual Average Daily Commercial Traffic for the segment. This is the average amount of daily commercial traffic for 2019. This value is a subset of AADT.\"}",
+        "num_single_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "num_combined_unit_caadt": "{\"value\": \"\\\"\\\"\"}",
+        "street_name": "{\"value\": \"Street name of where the segment is located.\"}",
+        "from_description": "{\"value\": \"The intersecting road at the beginning of the segment.\"}",
+        "to_description": "{\"value\": \"The intersecting road at the end of the segment.\"}",
+        "num_lanes": "{\"value\": \"Total number of lanes in both directions within the segment.\"}",
+        "nfc_name": "{\"value\": \"National Functional Classification (NFC) of the segment assigned by MDOT. These values include other principal arterial, other freeway, minor collector, interstate, minor arterial, and major collector.\"}",
+        "posted_speed": "{\"value\": \"Posted speed limit for segment.\"}",
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    },
+    {
+      "file": "traffic_2024_part1.json",
+      "year": 2024,
+      "part": 1,
+      "rows": 1000,
+      "sha256": "037e8a260be536b54cf8242d8712a9bbe3a2dd229151238978790151cb0cb3cc",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeString",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeDouble",
+        "num_caadt": "esriFieldTypeDouble",
+        "num_single_unit_caadt": "esriFieldTypeDouble",
+        "num_combined_unit_caadt": "esriFieldTypeDouble",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeDouble",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeString",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 1000
+        },
+        "route_id": {
+          "str": 1000
+        },
+        "beginning_milepoint": {
+          "float": 512,
+          "int": 488
+        },
+        "ending_milepoint": {
+          "float": 1000
+        },
+        "location_id": {
+          "str": 1000
+        },
+        "facility_type": {
+          "str": 1000
+        },
+        "program": {
+          "str": 1000
+        },
+        "num_aadt": {
+          "int": 1000
+        },
+        "num_caadt": {
+          "int": 687,
+          "NoneType": 313
+        },
+        "num_single_unit_caadt": {
+          "int": 687,
+          "NoneType": 313
+        },
+        "num_combined_unit_caadt": {
+          "int": 687,
+          "NoneType": 313
+        },
+        "street_name": {
+          "str": 1000
+        },
+        "from_description": {
+          "str": 1000
+        },
+        "to_description": {
+          "str": 1000
+        },
+        "num_lanes": {
+          "int": 1000
+        },
+        "nfc_name": {
+          "str": 1000
+        },
+        "posted_speed": {
+          "str": 996,
+          "NoneType": 4
+        },
+        "ObjectId": {
+          "int": 1000
+        },
+        "Shape__Length": {
+          "float": 1000
+        }
+      },
+      "object_id_min": 1,
+      "object_id_max": 1000,
+      "exceeded_transfer_limit": true,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": null,
+        "route_id": null,
+        "beginning_milepoint": null,
+        "ending_milepoint": null,
+        "location_id": null,
+        "facility_type": null,
+        "program": null,
+        "num_aadt": null,
+        "num_caadt": null,
+        "num_single_unit_caadt": null,
+        "num_combined_unit_caadt": null,
+        "street_name": null,
+        "from_description": null,
+        "to_description": null,
+        "num_lanes": null,
+        "nfc_name": null,
+        "posted_speed": null,
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    },
+    {
+      "file": "traffic_2024_part2.json",
+      "year": 2024,
+      "part": 2,
+      "rows": 427,
+      "sha256": "a45a574116ba31d4d02796290c6023f9f2d652039d23012dccdc1ad2d4e1f47d",
+      "declared_field_types": {
+        "route_location_id": "esriFieldTypeString",
+        "route_id": "esriFieldTypeString",
+        "beginning_milepoint": "esriFieldTypeSingle",
+        "ending_milepoint": "esriFieldTypeSingle",
+        "location_id": "esriFieldTypeString",
+        "facility_type": "esriFieldTypeString",
+        "program": "esriFieldTypeString",
+        "num_aadt": "esriFieldTypeDouble",
+        "num_caadt": "esriFieldTypeDouble",
+        "num_single_unit_caadt": "esriFieldTypeDouble",
+        "num_combined_unit_caadt": "esriFieldTypeDouble",
+        "street_name": "esriFieldTypeString",
+        "from_description": "esriFieldTypeString",
+        "to_description": "esriFieldTypeString",
+        "num_lanes": "esriFieldTypeDouble",
+        "nfc_name": "esriFieldTypeString",
+        "posted_speed": "esriFieldTypeString",
+        "ObjectId": "esriFieldTypeOID",
+        "Shape__Length": "esriFieldTypeDouble"
+      },
+      "observed_json_value_types": {
+        "route_location_id": {
+          "str": 427
+        },
+        "route_id": {
+          "str": 427
+        },
+        "beginning_milepoint": {
+          "float": 147,
+          "int": 280
+        },
+        "ending_milepoint": {
+          "float": 427
+        },
+        "location_id": {
+          "str": 427
+        },
+        "facility_type": {
+          "str": 427
+        },
+        "program": {
+          "str": 427
+        },
+        "num_aadt": {
+          "int": 427
+        },
+        "num_caadt": {
+          "int": 351,
+          "NoneType": 76
+        },
+        "num_single_unit_caadt": {
+          "int": 351,
+          "NoneType": 76
+        },
+        "num_combined_unit_caadt": {
+          "int": 351,
+          "NoneType": 76
+        },
+        "street_name": {
+          "str": 408,
+          "NoneType": 19
+        },
+        "from_description": {
+          "str": 421,
+          "NoneType": 6
+        },
+        "to_description": {
+          "str": 421,
+          "NoneType": 6
+        },
+        "num_lanes": {
+          "int": 406,
+          "NoneType": 21
+        },
+        "nfc_name": {
+          "str": 411,
+          "NoneType": 16
+        },
+        "posted_speed": {
+          "str": 391,
+          "NoneType": 36
+        },
+        "ObjectId": {
+          "int": 427
+        },
+        "Shape__Length": {
+          "float": 427
+        }
+      },
+      "object_id_min": 1001,
+      "object_id_max": 1427,
+      "exceeded_transfer_limit": null,
+      "geometry_type": "esriGeometryPolyline",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "geometry_properties": {
+        "shapeLengthFieldName": "Shape__Length",
+        "units": "esriMeters"
+      },
+      "geometry_present_rows": 0,
+      "field_descriptions": {
+        "route_location_id": null,
+        "route_id": null,
+        "beginning_milepoint": null,
+        "ending_milepoint": null,
+        "location_id": null,
+        "facility_type": null,
+        "program": null,
+        "num_aadt": null,
+        "num_caadt": null,
+        "num_single_unit_caadt": null,
+        "num_combined_unit_caadt": null,
+        "street_name": null,
+        "from_description": null,
+        "to_description": null,
+        "num_lanes": null,
+        "nfc_name": null,
+        "posted_speed": null,
+        "ObjectId": null,
+        "Shape__Length": null
+      }
+    }
+  ],
+  "within_year_part_overlap": [
+    {
+      "year": 2022,
+      "exact_features_shared": 0,
+      "shared_object_id": 0,
+      "shared_route_location_id": 0,
+      "shared_location_id": 37
+    },
+    {
+      "year": 2023,
+      "exact_features_shared": 0,
+      "shared_object_id": 0,
+      "shared_route_location_id": 0,
+      "shared_location_id": 33
+    },
+    {
+      "year": 2024,
+      "exact_features_shared": 0,
+      "shared_object_id": 0,
+      "shared_route_location_id": 0,
+      "shared_location_id": 39
+    }
+  ],
+  "by_year": {
+    "2022": {
+      "records": 1458,
+      "unique_route_location_ids": 1458,
+      "unique_location_ids": 1370,
+      "rows_with_repeated_location_id": 164,
+      "missing_values": {
+        "beginning_milepoint": 0,
+        "ending_milepoint": 0,
+        "facility_type": 0,
+        "from_description": 0,
+        "location_id": 0,
+        "nfc_name": 10,
+        "num_aadt": 0,
+        "num_caadt": 2,
+        "num_combined_unit_caadt": 2,
+        "num_lanes": 15,
+        "num_single_unit_caadt": 2,
+        "object_id": 0,
+        "posted_speed": 37,
+        "program": 0,
+        "route_id": 0,
+        "route_location_id": 0,
+        "shape_length": 0,
+        "street_name": 13,
+        "to_description": 0
+      },
+      "quality_flags": {
+        "num_single_unit_caadt_invalid": 0,
+        "num_single_unit_caadt_fractional": 0,
+        "num_aadt_invalid": 0,
+        "num_aadt_fractional": 0,
+        "num_combined_unit_caadt_invalid": 0,
+        "num_combined_unit_caadt_fractional": 0,
+        "num_caadt_invalid": 0,
+        "num_caadt_fractional": 0,
+        "commercial_exceeds_total": 0,
+        "commercial_components_mismatch": 2,
+        "num_lanes_invalid": 0,
+        "posted_speed_invalid": 0,
+        "shape_length_invalid": 0,
+        "num_lanes_fractional": 0,
+        "negative_milepoint": 0,
+        "nonfinite_milepoint": 0,
+        "reversed_or_zero_milepoint_span": 0,
+        "missing_segment_identifier": 0,
+        "duplicate_segment_year": 0,
+        "duplicate_object_id_year": 0
+      },
+      "zero_traffic_counts": {
+        "num_aadt": 0,
+        "num_caadt": 380,
+        "num_combined_unit_caadt": 422,
+        "num_single_unit_caadt": 381
+      },
+      "ranges": {
+        "beginning_milepoint": {
+          "min": 0.0,
+          "max": 35.84568
+        },
+        "ending_milepoint": {
+          "min": 0.0084478,
+          "max": 36.51186
+        },
+        "num_aadt": {
+          "min": 54.0,
+          "max": 147840.0
+        },
+        "num_caadt": {
+          "min": 0.0,
+          "max": 15070.0
+        },
+        "num_combined_unit_caadt": {
+          "min": 0.0,
+          "max": 11163.0
+        },
+        "num_lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "num_single_unit_caadt": {
+          "min": 0.0,
+          "max": 4731.0
+        },
+        "object_id": {
+          "min": 1.0,
+          "max": 1458.0
+        },
+        "posted_speed": {
+          "min": 10.0,
+          "max": 65.0
+        },
+        "shape_length": {
+          "min": 16.62313937228831,
+          "max": 14117.395022801595
+        }
+      }
+    },
+    "2023": {
+      "records": 1439,
+      "unique_route_location_ids": 1439,
+      "unique_location_ids": 1341,
+      "rows_with_repeated_location_id": 181,
+      "missing_values": {
+        "beginning_milepoint": 0,
+        "ending_milepoint": 0,
+        "facility_type": 2,
+        "from_description": 0,
+        "location_id": 0,
+        "nfc_name": 10,
+        "num_aadt": 0,
+        "num_caadt": 392,
+        "num_combined_unit_caadt": 392,
+        "num_lanes": 15,
+        "num_single_unit_caadt": 392,
+        "object_id": 0,
+        "posted_speed": 36,
+        "program": 0,
+        "route_id": 0,
+        "route_location_id": 0,
+        "shape_length": 0,
+        "street_name": 13,
+        "to_description": 0
+      },
+      "quality_flags": {
+        "num_single_unit_caadt_invalid": 0,
+        "num_single_unit_caadt_fractional": 0,
+        "num_aadt_invalid": 0,
+        "num_aadt_fractional": 0,
+        "num_combined_unit_caadt_invalid": 0,
+        "num_combined_unit_caadt_fractional": 0,
+        "num_caadt_invalid": 0,
+        "num_caadt_fractional": 0,
+        "commercial_exceeds_total": 0,
+        "commercial_components_mismatch": 0,
+        "num_lanes_invalid": 0,
+        "posted_speed_invalid": 0,
+        "shape_length_invalid": 0,
+        "num_lanes_fractional": 0,
+        "negative_milepoint": 31,
+        "nonfinite_milepoint": 0,
+        "reversed_or_zero_milepoint_span": 0,
+        "missing_segment_identifier": 0,
+        "duplicate_segment_year": 0,
+        "duplicate_object_id_year": 0
+      },
+      "zero_traffic_counts": {
+        "num_aadt": 0,
+        "num_caadt": 1,
+        "num_combined_unit_caadt": 40,
+        "num_single_unit_caadt": 1
+      },
+      "ranges": {
+        "beginning_milepoint": {
+          "min": -3e-08,
+          "max": 12.28434
+        },
+        "ending_milepoint": {
+          "min": 0.0084478,
+          "max": 38.45779
+        },
+        "num_aadt": {
+          "min": 50.0,
+          "max": 178210.0
+        },
+        "num_caadt": {
+          "min": 0.0,
+          "max": 15788.0
+        },
+        "num_combined_unit_caadt": {
+          "min": 0.0,
+          "max": 13143.0
+        },
+        "num_lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "num_single_unit_caadt": {
+          "min": 0.0,
+          "max": 5238.0
+        },
+        "object_id": {
+          "min": 1.0,
+          "max": 1439.0
+        },
+        "posted_speed": {
+          "min": 15.0,
+          "max": 65.0
+        },
+        "shape_length": {
+          "min": 16.62313937228831,
+          "max": 14117.395022801595
+        }
+      }
+    },
+    "2024": {
+      "records": 1427,
+      "unique_route_location_ids": 1427,
+      "unique_location_ids": 1329,
+      "rows_with_repeated_location_id": 180,
+      "missing_values": {
+        "beginning_milepoint": 0,
+        "ending_milepoint": 0,
+        "facility_type": 0,
+        "from_description": 6,
+        "location_id": 0,
+        "nfc_name": 16,
+        "num_aadt": 0,
+        "num_caadt": 389,
+        "num_combined_unit_caadt": 389,
+        "num_lanes": 21,
+        "num_single_unit_caadt": 389,
+        "object_id": 0,
+        "posted_speed": 40,
+        "program": 0,
+        "route_id": 0,
+        "route_location_id": 0,
+        "shape_length": 0,
+        "street_name": 19,
+        "to_description": 6
+      },
+      "quality_flags": {
+        "num_single_unit_caadt_invalid": 0,
+        "num_single_unit_caadt_fractional": 0,
+        "num_aadt_invalid": 0,
+        "num_aadt_fractional": 0,
+        "num_combined_unit_caadt_invalid": 0,
+        "num_combined_unit_caadt_fractional": 0,
+        "num_caadt_invalid": 0,
+        "num_caadt_fractional": 0,
+        "commercial_exceeds_total": 0,
+        "commercial_components_mismatch": 1,
+        "num_lanes_invalid": 0,
+        "posted_speed_invalid": 0,
+        "shape_length_invalid": 0,
+        "num_lanes_fractional": 0,
+        "negative_milepoint": 0,
+        "nonfinite_milepoint": 0,
+        "reversed_or_zero_milepoint_span": 0,
+        "missing_segment_identifier": 0,
+        "duplicate_segment_year": 0,
+        "duplicate_object_id_year": 0
+      },
+      "zero_traffic_counts": {
+        "num_aadt": 0,
+        "num_caadt": 6,
+        "num_combined_unit_caadt": 39,
+        "num_single_unit_caadt": 6
+      },
+      "ranges": {
+        "beginning_milepoint": {
+          "min": 0.0,
+          "max": 35.84568
+        },
+        "ending_milepoint": {
+          "min": 0.0084478,
+          "max": 36.51186
+        },
+        "num_aadt": {
+          "min": 33.0,
+          "max": 178388.0
+        },
+        "num_caadt": {
+          "min": 0.0,
+          "max": 15803.0
+        },
+        "num_combined_unit_caadt": {
+          "min": 0.0,
+          "max": 12043.0
+        },
+        "num_lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "num_single_unit_caadt": {
+          "min": 0.0,
+          "max": 5282.0
+        },
+        "object_id": {
+          "min": 1.0,
+          "max": 1427.0
+        },
+        "posted_speed": {
+          "min": 15.0,
+          "max": 65.0
+        },
+        "shape_length": {
+          "min": 16.62313937228831,
+          "max": 15986.559603345233
+        }
+      }
+    }
+  },
+  "missing_values": {
+    "beginning_milepoint": 0,
+    "ending_milepoint": 0,
+    "facility_type": 2,
+    "from_description": 6,
+    "location_id": 0,
+    "nfc_name": 36,
+    "num_aadt": 0,
+    "num_caadt": 783,
+    "num_combined_unit_caadt": 783,
+    "num_lanes": 51,
+    "num_single_unit_caadt": 783,
+    "object_id": 0,
+    "posted_speed": 113,
+    "program": 0,
+    "route_id": 0,
+    "route_location_id": 0,
+    "shape_length": 0,
+    "street_name": 45,
+    "to_description": 6
+  },
+  "quality_flags": {
+    "num_single_unit_caadt_invalid": 0,
+    "num_single_unit_caadt_fractional": 0,
+    "num_aadt_invalid": 0,
+    "num_aadt_fractional": 0,
+    "num_combined_unit_caadt_invalid": 0,
+    "num_combined_unit_caadt_fractional": 0,
+    "num_caadt_invalid": 0,
+    "num_caadt_fractional": 0,
+    "commercial_exceeds_total": 0,
+    "commercial_components_mismatch": 3,
+    "num_lanes_invalid": 0,
+    "posted_speed_invalid": 0,
+    "shape_length_invalid": 0,
+    "num_lanes_fractional": 0,
+    "negative_milepoint": 31,
+    "nonfinite_milepoint": 0,
+    "reversed_or_zero_milepoint_span": 0,
+    "missing_segment_identifier": 0,
+    "duplicate_segment_year": 0,
+    "duplicate_object_id_year": 0
+  },
+  "output_dtypes": {
+    "route_location_id": "string",
+    "route_id": "string",
+    "beginning_milepoint": "Float64",
+    "ending_milepoint": "Float64",
+    "location_id": "string",
+    "facility_type": "string",
+    "program": "string",
+    "num_aadt": "Int64",
+    "num_caadt": "Int64",
+    "num_single_unit_caadt": "Int64",
+    "num_combined_unit_caadt": "Int64",
+    "street_name": "string",
+    "from_description": "string",
+    "to_description": "string",
+    "num_lanes": "Int64",
+    "nfc_name": "string",
+    "posted_speed": "Int64",
+    "object_id": "Int64",
+    "shape_length": "Float64",
+    "year": "int64",
+    "source_file": "object",
+    "source_sha256": "object",
+    "source_feature_number": "int64",
+    "source_geometry_crs": "object",
+    "geometry_present": "bool",
+    "geometry_json": "object",
+    "num_single_unit_caadt_invalid": "boolean",
+    "num_single_unit_caadt_fractional": "boolean",
+    "num_aadt_invalid": "boolean",
+    "num_aadt_fractional": "boolean",
+    "num_combined_unit_caadt_invalid": "boolean",
+    "num_combined_unit_caadt_fractional": "boolean",
+    "num_caadt_invalid": "boolean",
+    "num_caadt_fractional": "boolean",
+    "commercial_exceeds_total": "boolean",
+    "commercial_components_mismatch": "boolean",
+    "num_lanes_invalid": "boolean",
+    "posted_speed_invalid": "boolean",
+    "shape_length_invalid": "boolean",
+    "num_lanes_fractional": "boolean",
+    "negative_milepoint": "boolean",
+    "nonfinite_milepoint": "boolean",
+    "reversed_or_zero_milepoint_span": "boolean",
+    "missing_segment_identifier": "bool",
+    "duplicate_segment_year": "bool",
+    "duplicate_object_id_year": "bool",
+    "segment_year_key": "string",
+    "year_basis": "object",
+    "temporal_resolution": "object",
+    "commercial_reference_year_status": "object",
+    "geographic_status": "object"
+  },
+  "cross_year_shared_route_location_ids": {
+    "2022_2023": 600,
+    "2023_2024": 608,
+    "2022_2024": 1283
+  },
+  "limitations": [
+    "Annual segment estimates are not actual daily counts or citywide totals.",
+    "Dataset years come from filenames; 2023 CAADT metadata mentions 2019.",
+    "First parts report exceededTransferLimit=true; pagination is complementary but service completeness is unverified.",
+    "No exported geometry: Detroit city membership and spatial matching cannot be verified.",
+    "Route-location IDs change across years; no balanced segment panel is assumed.",
+    "2022 zero commercial counts are preserved; zero-versus-unreported semantics are not independently verified.",
+    "Shape length is in Web Mercator projected metres, not ground-corrected road length.",
+    "Posted speed units are not specified in these JSONs; no conversion or unit assignment is made."
+  ]
+}

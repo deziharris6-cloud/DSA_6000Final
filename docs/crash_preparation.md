@@ -150,8 +150,8 @@ are retained and flagged coordinate_membership_disagreement. The cleaner also
 provides boundary_distance_m and within_one_metre_of_boundary for sensitivity
 analysis; the one-metre indicator does not change the filter.
 
-Per-record measurements are in data/processed/crash_coordinate_disagreements.csv;
-aggregate measurements and boundary SHA-256 are in crash_coordinate_audit.json.
+Per-record measurements are in reports/crash_coordinate_disagreements.csv;
+aggregate measurements and boundary SHA-256 are in reports/crash_coordinate_audit.json.
 The processed crash dataset records the boundary hash on every row. The audit
 and cleaner both fail on an invalid boundary instead of silently repairing it;
 the cleaner stops if x/y are invalid or disagree with geom/geog.

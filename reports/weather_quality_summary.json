@@ -1,0 +1,36 @@
+{
+  "input_rows": 1096,
+  "outside_period_removed": 0,
+  "exact_duplicates_removed": 0,
+  "output_rows": 1096,
+  "station": "USW00094847",
+  "date_min": "2022-01-01",
+  "date_max": "2024-12-31",
+  "observations_by_year": {
+    "2022": 365,
+    "2023": 365,
+    "2024": 366
+  },
+  "missing_measurements": {
+    "prcp": 0,
+    "snow": 0,
+    "snwd": 0,
+    "tavg": 1096,
+    "tmax": 0,
+    "tmin": 0
+  },
+  "missing_source_calendar_dates": [],
+  "duplicate_dates": 0,
+  "quality_flags": {
+    "invalid_measurement": 0,
+    "temperature_order_issue": 0,
+    "tavg_outside_daily_range": 0,
+    "unusual_observation": 14
+  },
+  "trace_counts": {
+    "prcp": 199,
+    "snow": 107,
+    "snwd": 56
+  },
+  "source_sha256": "21340bd95e906b99c2c7115d0885359c838793083e71dbb6aa25907f6374d412"
+}

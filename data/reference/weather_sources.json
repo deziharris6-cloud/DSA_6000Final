@@ -1,0 +1,14 @@
+{
+  "retrieved_date": "2026-11-15",
+  "raw_sha256": "21340bd95e906b99c2c7115d0885359c838793083e71dbb6aa25907f6374d412",
+  "files": {
+    "weather_noaa_standard_units.json": {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094847&startDate=2022-01-01&endDate=2024-12-31&dataTypes=PRCP,SNOW,SNWD,TAVG,TMAX,TMIN&units=standard&includeAttributes=true&format=json",
+      "sha256": "eb8f00c570e1e005b34f69e67ea6c3531bb493ad35fe758bc83cccc8319e5dcb"
+    },
+    "weather_noaa_metric_sample.json": {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094847&startDate=2022-01-01&endDate=2022-01-05&dataTypes=PRCP,SNOW,SNWD,TAVG,TMAX,TMIN&units=metric&includeAttributes=true&format=json",
+      "sha256": "f1a1984f278c9681bda900a5e562cdaf3fe785f45ae3ec75425e065b46e2214d"
+    }
+  }
+}

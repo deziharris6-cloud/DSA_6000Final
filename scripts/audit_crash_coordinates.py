@@ -103,7 +103,7 @@ def main():
         "boundary_sha256": hashlib.sha256((REFERENCE / "detroit_boundary.geojson").read_bytes()).hexdigest(),
         "distance_crs": "EPSG:32617; separation uses WGS84 geodesic",
     }
-    target = ROOT / "data/processed"
+    target = ROOT / "reports"
     target.mkdir(parents=True, exist_ok=True)
     detail.to_csv(target / "crash_coordinate_disagreements.csv", index=False)
     (target / "crash_coordinate_audit.json").write_text(json.dumps(summary, indent=2) + "\n")
